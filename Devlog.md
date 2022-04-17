@@ -1,3 +1,11 @@
+### 17/04/2022 
+
+Changes:
+* Added support for condition moves, right now only poison
+* Fixed freeze battle on pokemon change
+* Added after turn cicle to the battle system
+* Change on HP managment
+
 ### 12/04/2022 
 
 Changes:
