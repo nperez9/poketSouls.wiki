@@ -1,3 +1,14 @@
+### 18/04/2022 
+
+Changes:
+* Added all the condition moves: 
+  - Burn, Paralyze, Freeze, Sleep
+* Added status moves
+* Added more pokemons
+* Start implementation of the little image of switch
+* Implementation of the beforeMove and StartStatus
+* Implementation of status Turns
+
 ### 17/04/2022 
 
 Changes:
