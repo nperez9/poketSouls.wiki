@@ -1,3 +1,11 @@
+### 23/04/2022 
+
+Changes:
+* Added UI for status move
+* Improved UI management and Gameobject
+* Added more sprites
+* Improved Code
+
 ### 18/04/2022 
 
 Changes:
